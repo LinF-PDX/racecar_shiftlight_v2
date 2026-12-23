@@ -1,0 +1,50 @@
+# CMake and Ninja output
+/build/
+/cmake-build-*/
+/Debug/
+/Release/
+/CMakeUserPresets.json
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/compile_commands.json
+/build.ninja
+/.ninja_deps
+/.ninja_log
+/.cmake/api/
+
+# Compiler and linker output outside the build tree
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.hex
+/firmware.bin
+
+# CubeMX scratch data and local editor state
+mx.scratch
+/.vscode/
+/.idea/
+/.vs/
+/.cache/
+__pycache__/
+
+# Share only the STM32 project and bundle definitions
+!/.settings/
+/.settings/*
+!/.settings/ide.store.json
+!/.settings/bundles.store.json
+!/.settings/bundles-lock.store.json
+
+# Temporary files and desktop metadata
+*~
+*.swp
+*.swo
+*.tmp
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
